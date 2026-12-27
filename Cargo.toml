@@ -1,0 +1,29 @@
+[package]
+name = "rex"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "A fast terminal with tabs and splits"
+repository = "https://github.com/hans-1337/rex"
+
+[workspace]
+members = ["ui"]
+
+[dependencies]
+anyhow = "1.0"
+rusty-ui = { path = "ui", features = ["terminal"] }
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+
+# Libraries are always optimized, so that a development build is quick to use.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

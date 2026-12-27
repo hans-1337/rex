@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Application
+Name=rex
+GenericName=Terminal
+GenericName[cs]=Terminál
+Comment=A fast terminal with tabs and splits
+Comment[cs]=Rychlý terminál s panely
+Exec=rex
+Icon=rex
+Terminal=false
+StartupWMClass=rex
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;příkazy;
+Actions=settings;
+
+[Desktop Action settings]
+Name=Settings
+Name[cs]=Nastavení
+Exec=rex --settings

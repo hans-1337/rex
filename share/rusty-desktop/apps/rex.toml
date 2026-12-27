@@ -1,0 +1,415 @@
+# The settings of rex. rex makes its own settings page from this file, and the
+# Settings of Rusty Desktop read it as well. Every setting has to be in here.
+command = "rex"
+name = "rex"
+icon = "terminal"
+config = "rex/config.toml"
+
+[[pages]]
+name = ["Personalization", "Přizpůsobení"]
+
+[[pages.rows]]
+kind = "title"
+name = ["Colors", "Barvy"]
+
+[[pages.rows]]
+kind = "list"
+key = "look.palette"
+name = ["Color scheme", "Barevné schéma"]
+default = "auto"
+values = ["auto", "rusty-dark", "rusty-light", "dracula", "nord", "gruvbox-dark", "gruvbox-light", "solarized-dark", "solarized-light", "tokyo-night", "catppuccin", "black"]
+labels = [["Like light or dark mode", "Podle světlého nebo tmavého režimu"], "Rusty Dark", "Rusty Light", "Dracula", "Nord", "Gruvbox Dark", "Gruvbox Light", "Solarized Dark", "Solarized Light", "Tokyo Night", "Catppuccin Mocha", "Black"]
+
+[[pages.rows]]
+kind = "choice"
+key = "look.theme"
+name = ["Mode", "Režim"]
+default = "auto"
+values = ["auto", "dark", "light"]
+labels = [["Like the desktop", "Podle plochy"], ["Dark", "Tmavý"], ["Light", "Světlý"]]
+
+[[pages.rows]]
+kind = "color"
+key = "look.accent"
+name = ["Accent color", "Barva zvýraznění"]
+default = ""
+
+[[pages.rows]]
+kind = "slider"
+key = "look.opacity"
+name = ["Background", "Pozadí"]
+default = 1.0
+from = 0.3
+to = 1.0
+step = 0.05
+
+[[pages.rows]]
+kind = "title"
+name = ["Text", "Text"]
+
+[[pages.rows]]
+kind = "input"
+key = "look.mono_font"
+name = ["Font", "Písmo"]
+help = ["All characters should have the same width", "Všechny znaky by měly být stejně široké"]
+default = "monospace"
+
+[[pages.rows]]
+kind = "slider"
+key = "look.font_size"
+name = ["Font size", "Velikost písma"]
+default = 14
+from = 7
+to = 36
+step = 1
+
+[[pages.rows]]
+kind = "slider"
+key = "look.line_height"
+name = ["Line height", "Výška řádků"]
+default = 1.0
+from = 0.8
+to = 2.0
+step = 0.05
+
+[[pages.rows]]
+kind = "slider"
+key = "look.padding"
+name = ["Space around the text", "Místo kolem textu"]
+default = 8
+from = 0
+to = 40
+step = 1
+
+[[pages.rows]]
+kind = "switch"
+key = "look.bold_bright"
+name = ["Bold text in brighter colors", "Tučný text v jasnějších barvách"]
+default = false
+
+[[pages.rows]]
+kind = "title"
+name = ["Cursor", "Kurzor"]
+
+[[pages.rows]]
+kind = "choice"
+key = "cursor.shape"
+name = ["Shape", "Tvar"]
+default = "block"
+values = ["block", "line", "underline"]
+labels = [["Block", "Blok"], ["Line", "Čára"], ["Underline", "Podtržení"]]
+
+[[pages.rows]]
+kind = "switch"
+key = "cursor.blink"
+name = ["Blinking", "Blikání"]
+default = false
+
+[[pages.rows]]
+kind = "title"
+name = ["Window", "Okno"]
+
+[[pages.rows]]
+kind = "choice"
+key = "tabs.position"
+name = ["Tabs", "Panely"]
+default = "top"
+values = ["top", "bottom"]
+labels = [["Top", "Nahoře"], ["Bottom", "Dole"]]
+
+[[pages.rows]]
+kind = "switch"
+key = "tabs.always"
+name = ["Show the tab bar for one tab", "Lišta i pro jediný panel"]
+default = true
+
+[[pages.rows]]
+kind = "choice"
+key = "look.language"
+name = ["Language", "Jazyk"]
+default = "auto"
+values = ["auto", "english", "czech"]
+labels = [["Like the desktop", "Podle plochy"], "English", "Čeština"]
+
+[[pages]]
+name = ["Shortcuts", "Klávesové zkratky"]
+
+[[pages.rows]]
+kind = "title"
+name = ["Tabs", "Panely"]
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.new_tab"
+name = ["New tab", "Nový panel"]
+default = "Ctrl+Shift+T"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.close"
+name = ["Close the tab or the part", "Zavřít panel nebo část"]
+default = "Ctrl+Shift+W"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.next_tab"
+name = ["Next tab", "Další panel"]
+default = "Ctrl+Tab"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.previous_tab"
+name = ["Previous tab", "Předchozí panel"]
+default = "Ctrl+Shift+Tab"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.rename"
+name = ["Rename the tab", "Přejmenovat panel"]
+default = "Ctrl+Shift+R"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.new_window"
+name = ["New window", "Nové okno"]
+default = "Ctrl+Shift+N"
+
+[[pages.rows]]
+kind = "text"
+name = ["Alt with 1 to 9 goes to that tab.", "Alt s 1 až 9 přejde na daný panel."]
+
+[[pages.rows]]
+kind = "title"
+name = ["Split", "Rozdělení"]
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.split_right"
+name = ["Split to the right", "Rozdělit doprava"]
+default = "Ctrl+Shift+E"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.split_down"
+name = ["Split downwards", "Rozdělit dolů"]
+default = "Ctrl+Shift+O"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.focus_left"
+name = ["Go left", "Přejít vlevo"]
+default = "Alt+Left"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.focus_right"
+name = ["Go right", "Přejít vpravo"]
+default = "Alt+Right"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.focus_up"
+name = ["Go up", "Přejít nahoru"]
+default = "Alt+Up"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.focus_down"
+name = ["Go down", "Přejít dolů"]
+default = "Alt+Down"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.zoom"
+name = ["Show only this part", "Ukázat jen tuto část"]
+default = "Ctrl+Shift+Z"
+
+[[pages.rows]]
+kind = "title"
+name = ["Text", "Text"]
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.copy"
+name = ["Copy", "Kopírovat"]
+default = "Ctrl+Shift+C"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.paste"
+name = ["Paste", "Vložit"]
+default = "Ctrl+Shift+V"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.select_all"
+name = ["Select everything", "Vybrat vše"]
+default = "Ctrl+Shift+A"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.search"
+name = ["Search", "Hledat"]
+default = "Ctrl+Shift+F"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.larger"
+name = ["Larger text", "Větší text"]
+default = "Ctrl+plus"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.smaller"
+name = ["Smaller text", "Menší text"]
+default = "Ctrl+minus"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.normal_size"
+name = ["Normal size", "Normální velikost"]
+default = "Ctrl+0"
+
+[[pages.rows]]
+kind = "title"
+name = ["Scrolling", "Posouvání"]
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.page_up"
+name = ["One page up", "O stránku nahoru"]
+default = "Shift+Page_Up"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.page_down"
+name = ["One page down", "O stránku dolů"]
+default = "Shift+Page_Down"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.to_top"
+name = ["To the first line", "Na první řádek"]
+default = "Shift+Home"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.to_end"
+name = ["To the last line", "Na poslední řádek"]
+default = "Shift+End"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.clear"
+name = ["Clear what was scrolled away", "Smazat, co je odscrollované"]
+default = "Ctrl+Shift+K"
+
+[[pages.rows]]
+kind = "title"
+name = ["Window", "Okno"]
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.fullscreen"
+name = ["Full screen", "Celá obrazovka"]
+default = "F11"
+
+[[pages.rows]]
+kind = "keys"
+key = "keys.settings"
+name = ["Settings", "Nastavení"]
+default = "Ctrl+comma"
+
+[[pages]]
+name = ["Behavior", "Chování"]
+
+[[pages.rows]]
+kind = "input"
+key = "shell.command"
+name = ["Shell", "Shell"]
+help = ["Empty: the one of your user", "Prázdné: ten, který má váš uživatel"]
+default = ""
+
+[[pages.rows]]
+kind = "switch"
+key = "shell.same_folder"
+name = ["New tabs start in the same folder", "Nové panely začínají ve stejné složce"]
+default = true
+
+[[pages.rows]]
+kind = "switch"
+key = "shell.keep_open"
+name = ["Stay open when a program fails", "Zůstat otevřený, když program skončí chybou"]
+default = true
+
+[[pages.rows]]
+kind = "switch"
+key = "behavior.confirm_close"
+name = ["Ask before closing a running program", "Zeptat se před zavřením běžícího programu"]
+default = true
+
+[[pages.rows]]
+kind = "switch"
+key = "behavior.copy_selected"
+name = ["Selecting text copies it", "Vybraný text se zkopíruje"]
+default = false
+
+[[pages.rows]]
+kind = "switch"
+key = "behavior.warn_paste"
+name = ["Ask before pasting several lines", "Zeptat se před vložením více řádků"]
+help = ["Only where they would run right away", "Jen tam, kde by se hned spustily"]
+default = true
+
+[[pages.rows]]
+kind = "switch"
+key = "behavior.bell"
+name = ["Mark a tab that rings the bell", "Označit panel, který zazvoní"]
+default = true
+
+[[pages.rows]]
+kind = "switch"
+key = "behavior.restore"
+name = ["Open the tabs of the last time", "Otevřít panely z minula"]
+default = false
+
+[[pages]]
+name = ["Performance", "Výkon"]
+
+[[pages.rows]]
+kind = "slider"
+key = "performance.history"
+name = ["Lines to scroll back", "Řádků k posunutí zpět"]
+default = 10000
+from = 0
+to = 100000
+step = 1000
+
+[[pages.rows]]
+kind = "text"
+name = ["10 000 lines need up to 25 MB of memory in every tab.", "10 000 řádků potřebuje až 25 MB paměti v každém panelu."]
+
+[[pages.rows]]
+kind = "list"
+key = "performance.fps"
+name = ["Pictures per second", "Obrázků za sekundu"]
+default = "display"
+values = ["display", "60", "30", "15"]
+labels = [["As many as the display shows", "Kolik ukáže displej"], "60", "30", "15"]
+
+[[pages.rows]]
+kind = "switch"
+key = "performance.slow_unfocused"
+name = ["Draw less often in the background", "Na pozadí kreslit méně často"]
+help = ["10 pictures per second while another window is in use", "10 obrázků za sekundu, když se používá jiné okno"]
+default = true
+
+[[pages.rows]]
+kind = "slider"
+key = "performance.wheel_lines"
+name = ["Lines per step of the mouse wheel", "Řádků na krok kolečka myši"]
+default = 3
+from = 1
+to = 12
+step = 1
+
