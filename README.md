@@ -16,7 +16,16 @@ its settings in its own Settings.
 
 ## Install
 
-You need [Rust](https://rustup.rs) and `libxkbcommon`:
+On an up-to-date Arch Linux with `libxkbcommon`, there is nothing to build:
+
+```bash
+curl -LO https://github.com/hans-1337/rex/releases/latest/download/rex-x86_64.tar.gz
+curl -LO https://github.com/hans-1337/rex/releases/latest/download/SHA256SUMS
+sha256sum -c SHA256SUMS && tar -xzf rex-x86_64.tar.gz
+./rex-x86_64/install.sh
+```
+
+To build it yourself, you need [Rust](https://rustup.rs) and `libxkbcommon`:
 
 ```bash
 git clone https://github.com/hans-1337/rex
